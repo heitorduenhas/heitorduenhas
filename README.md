@@ -1,26 +1,34 @@
 # Heitor Duenhas
 
-**`Desenvolvedor Back-End`**
+**Desenvolvedor Back-End**
 
-# Olá! 👋
+---
 
-Me chamo **Heitor Duenhas**, tenho 19 anos e sou estudante de **Ciência da Computação** na **FIAP**.
+* 🎓 Estudante de Ciências da Computação  
+  Sempre buscando aprender novas tecnologias e aprimorar as minhas Habilidades.
+  
+* 💻 Desenvolvedor Back-End  
+  Focado em Java, Spring Boot e APIs RESTful, com interesse crescente em Cloud Computing e AWS.
 
-Sou apaixonado por tecnologia e desenvolvimento de software. Gosto de compreender os conceitos e a arquitetura por trás das tecnologias antes de utilizá-las, buscando construir soluções bem estruturadas e de fácil manutenção.
+* 🚀 Projetos  
+  Estou desenvolvendo projetos pessoais utilizando arquitetura de microsserviços, Java, Spring e PostgreSQL, aplicando boas práticas de desenvolvimento com foco em escalabilidade, organização e facilidade de manutenção.
 
-Atualmente, estou direcionando meus estudos para o desenvolvimento **Back-End com Java**, aprofundando meus conhecimentos em Programação Orientada a Objetos, estruturas de dados, algoritmos e boas práticas de desenvolvimento. Também tenho experiência com projetos acadêmicos utilizando Java e Python.
+---
 
-Além da programação, tenho interesse em **Game Development** e **Game Design**, áreas nas quais desenvolvo projetos pessoais para explorar mecânicas, arquitetura de sistemas e resolução de problemas.
+### 🤖 Tecnologias
 
-Neste GitHub você encontrará projetos de estudo, trabalhos acadêmicos e projetos pessoais que acompanham minha evolução como desenvolvedor.
-
-### 🤖 Linguagens e Tecnologias
+* Linguagens: Java, SQL
+* Frameworks: Spring Boot
+* Banco de dados: PostgreSQL, Redis
+* Ferramentas: Git, Postman, Docker
+* Cloud: AWS
+* Outras: HTML, CSS
 
 <img 
     align="left" 
     alt="Java"
     title="Java" 
-    width="30px" 
+    width="50px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
 />
@@ -28,47 +36,71 @@ Neste GitHub você encontrará projetos de estudo, trabalhos acadêmicos e proje
     align="left" 
     alt="Spring" 
     title="Spring"
-    width="30px" 
+    width="50px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" 
 />
 <img 
     align="left" 
-    alt="CSharp" 
-    title="CSharp"
-    width="30px" 
+    alt="PostgreSQL" 
+    title="PostgreSQL"
+    width="50px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg"
 />
 <img 
     align="left" 
-    alt="Unity"
-    title="Unity" 
-    width="30px" 
+    alt="Postman" 
+    title="Postman"
+    width="50px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-plain.svg"
+/>
+<img 
+    align="left" 
+    alt="Redis" 
+    title="Redis"
+    width="50px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"
+/>
+<img 
+    align="left" 
+    alt="Docker" 
+    title="Docker"
+    width="50px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+/>
+<img 
+    align="left" 
+    alt="AWS" 
+    title="AWS"
+    width="50px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
 />
 <img 
     align="left" 
     alt="Git" 
     title="Git"
-    width="30px" 
+    width="50px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
 <img 
     align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
+    alt="HTML" 
+    title="HTML"
+    width="50px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
 />
 <img 
     align="left" 
-    alt="Django" 
-    title="Django"
-    width="30px" 
+    alt="CSS" 
+    title="CSS"
+    width="50px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
 />
